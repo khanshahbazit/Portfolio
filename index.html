@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khan Shahbaz | Thumbnail Artist</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- AOS animations -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="loader"></div>
+    <p>Loading Portfolio...</p>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1 id="typed"></h1>
+      <p class="tagline">Premium Thumbnail Artist | 200+ Projects Completed</p>
+      <a href="#portfolio" class="btn">See My Work</a>
+    </div>
+    <canvas id="particles"></canvas>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about" data-aos="fade-up">
+    <h2>About Me</h2>
+    <p>
+      I’m <strong>Khan Shahbaz</strong>, a professional Thumbnail Artist who has worked with
+      <span class="highlight">50+ creators worldwide</span>.  
+      My designs are built to <strong>grab attention</strong> and 
+      <strong>increase clicks</strong>.  
+      With more than <span class="highlight">200+ thumbnails</span> delivered, 
+      I know how to make your content stand out.
+    </p>
+  </section>
+
+  <!-- Portfolio -->
+  <section class="portfolio" id="portfolio">
+    <h2 data-aos="fade-up">My Thumbnails</h2>
+    <div class="grid">
+      <div class="card" data-aos="zoom-in"><img src="thumb1.jpg" alt="Thumbnail 1"></div>
+      <div class="card" data-aos="zoom-in"><img src="thumb2.jpg" alt="Thumbnail 2"></div>
+      <div class="card" data-aos="zoom-in"><img src="thumb3.jpg" alt="Thumbnail 3"></div>
+      <div class="card" data-aos="zoom-in"><img src="thumb4.jpg" alt="Thumbnail 4"></div>
+      <div class="card" data-aos="zoom-in"><img src="thumb5.jpg" alt="Thumbnail 5"></div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats" data-aos="fade-up">
+    <div class="stat"><h3><span class="counter" data-target="200">0</span>+</h3><p>Thumbnails</p></div>
+    <div class="stat"><h3><span class="counter" data-target="50">0</span>+</h3><p>Clients</p></div>
+    <div class="stat"><h3><span class="counter" data-target="3">0</span>+</h3><p>Years Experience</p></div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials" id="testimonials" data-aos="fade-up">
+    <h2>What Clients Say</h2>
+    <div class="test-grid">
+      <div class="test-card">“Shahbaz’s thumbnails boosted my views instantly.” <br><strong>- Gaming Creator</strong></div>
+      <div class="test-card">“Super clean and premium design, worth every penny.” <br><strong>- Tech YouTuber</strong></div>
+      <div class="test-card">“Best thumbnail artist I’ve worked with.” <br><strong>- Streamer</strong></div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact" data-aos="fade-up">
+    <h2>Contact Me</h2>
+    <form id="contact-form">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <p class="email-note">Or email me directly at 
+      <a href="mailto:khanshahbazit@gmail.com">khanshahbazit@gmail.com</a>
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Khan Shahbaz | Premium Thumbnail Artist 🚀</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@2/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
